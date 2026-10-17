@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# API keys / secrets
+.env
+config_secret.py
+
+# Data files (optional - depends on your strategy, see note below)
+data/raw/*.csv
+data/processed/*.csv
+
+# OS-specific files
+.DS_Store
+Thumbs.db
