@@ -1,0 +1,27 @@
+{
+  // Use the project's existing virtual environment
+  "python.defaultInterpreterPath": "${workspaceFolder}\\venv\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true,
+
+  // Notebooks: run with the file's folder as working directory,
+  // so relative paths like "df_final_merged_clean.parquet" keep working
+  "jupyter.notebookFileRoot": "${fileDirname}",
+  "notebook.lineNumbers": "on",
+  "notebook.output.scrolling": true,
+
+  // Keep the 1,900 venv files and big data out of search / file watcher
+  "files.exclude": {
+    "**/.ipynb_checkpoints": true,
+    "**/__pycache__": true
+  },
+  "files.watcherExclude": {
+    "**/venv/**": true,
+    "**/raw_data/**": true,
+    "**/cleaned_data/**": true
+  },
+  "search.exclude": {
+    "**/venv": true,
+    "**/*.csv": true,
+    "**/*.parquet": true
+  }
+}

@@ -1,22 +1,25 @@
-# Virtual environment
+# Virtual environment and caches
 venv/
 env/
-
-# Python cache files
 __pycache__/
 *.pyc
-
-# Jupyter checkpoints
 .ipynb_checkpoints/
 
-# API keys / secrets
+# Secrets
 .env
-config_secret.py
 
-# Data files (optional - depends on your strategy, see note below)
-data/raw/*.csv
-data/processed/*.csv
+# Large MaStR raw data (>100 MB) – download again via notebook 01 (NEU_LADEN = True)
+raw_data/batterie_*.parquet
 
-# OS-specific files
+# Generated data – rebuilt by notebooks 02–04
+data/processed/
+powerbi/*.csv
+
+# Old export
+powerbi_export/
+archive/
+
+# OS files
 .DS_Store
 Thumbs.db
+EOF

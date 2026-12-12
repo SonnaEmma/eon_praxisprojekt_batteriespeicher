@@ -1,0 +1,19 @@
+{
+  "name": "E.ON Praxisprojekt – Batteriespeicher",
+  "dataColors": ["#1F5FAE", "#E0A526", "#C2511A", "#14213D", "#2A9D8F", "#8FB8EA", "#9A6B00", "#6B7280"],
+  "background": "#F6F5F0",
+  "foreground": "#14213D",
+  "tableAccent": "#1F5FAE",
+  "good": "#2A9D8F",
+  "neutral": "#E0A526",
+  "bad": "#C2511A",
+  "maximum": "#14213D",
+  "center": "#8FB8EA",
+  "minimum": "#F6F5F0",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#14213D" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#14213D" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#4A5568" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#1F5FAE" }
+  }
+}
