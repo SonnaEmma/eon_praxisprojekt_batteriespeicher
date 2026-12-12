@@ -25,6 +25,7 @@ fonttools==4.67.0
 formulaic==1.2.2
 fqdn==1.6.0
 h11==0.16.0
+holidays==0.110
 httpcore==1.0.9
 httpx==0.28.1
 idna==3.20
@@ -74,7 +75,7 @@ nest-asyncio2==1.7.4
 notebook==7.6.3
 notebook_shim==0.2.4
 numpy==2.5.4
-open_mastr==1.0.0
+open_mastr==1.1.0
 packaging==26.3
 pandas==3.0.6
 pandocfilters==1.5.1
@@ -91,7 +92,7 @@ pyarrow==26.0.1
 pycparser==3.11
 Pygments==2.21.0
 pyparsing==3.3.3
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
 python-json-logger==4.2.0
 pytz==2026.5
 pywin32-ctypes==0.2.3
